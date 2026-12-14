@@ -1,4 +1,10 @@
 # Tales of Patches
+
+Installation instructions can be found at the [wiki](https://github.com/Sora3100/Tales_of_Patches/wiki).
+
+Changelog can be found [here](https://github.com/Sora3100/Tales_of_Patches/blob/main/CHANGELOG.md).
+
+Below you will see a listing of features available from patches found here.
  
  ## Rebirth (PS2)
 Available for SLPS25450.
@@ -101,57 +107,6 @@ Features:
    - Each player gets their own target indicator
    - Stage edge is displayed for every non auto character
    - A character's HUD elements will now go semi-transparent if a player would be occluded behind them
-   
- 
- ### Installation guide for the VitaCheat database files:
-    Edit the file according to your needs. The file shows which lines and what to edit.
-
-  **Vita and Vita TV**:
-    
-	  Install and setup VitaCheat (https://github.com/r0ah/vitacheat/wiki/Quick-Start)
-      Place the files into ux0:vitacheat/db/
-      Enable it on the overlay (or edit _V0 to _V1)
-  
-  **Vita3K**:
-    
-	  Place the files into Vita3K/cheats/
-      Enable it in Manage -> Cheats (or edit _V0 to _V1)
-
- ### Installation guide for the multiplayer patch:
-  **Vita, Vita TV and Vita3K**:
-  
-    Place the files into ux0:tai/
-  
-  **Vita**:
-  
-    Install and setup MiniVitaTV (https://github.com/TheOfficialFloW/MiniVitaTV) and pair your controllers.
-	
-  **Vita3K**:
-  
-    Enable PS TV mode.
-  
-  **Vita and Vita TV**:
-  
-    Edit the config.txt in ux0:tai/ with the following: (create it if it doesn't exist)
-    ux0:tai/toir_hr_ctrl.skrpx goes below *KERNEL
-	
-	*This is required because otherwise controller 2 won't work.
-  
-  **Vita, Vita TV and Vita3K**:
-  
-    Edit the config.txt in ux0:tai/ with the following: (create it if it doesn't exist)
-    ux0:tai/toir_hr_coop.suprx goes below *PCSG00009. (if it's not in the config, add it)
-	
-  **Vita, Vita TV**:
-    
-	Reboot the system.
-	
-Once in-game, player 2-4 can either change their control mode from the field arte menu, or in battle with select.
-  
- #### Troubleshooting:
-   If all controllers control slot 1, MiniVitaTV hasn't been setup properly or PS TV mode hasn't been enabled.
-   
-   If the button hint doesn't appear in the arte menu, the patch isn't loaded. Check if you put the patch in the correct place, and if you setup your config.txt properly.
 
 Thanks to Kevan for testing the multiplayer patch on a real PS Vita.
 
@@ -175,55 +130,12 @@ Features:
    - When more than 1 player is active, Chase Link stops and camera changes are disabled to make it a smoother experience
    - Cross Chase Charge is now bound to a button combo, Chase Link is still required to execute
    - A character's HUD elements will now go semi-transparent if a player would be occluded behind them
- 
- ### Installation guide for the VitaCheat database files:
-    Edit the file according to your needs. The file shows which lines and what to edit.
-
-  **Vita and Vita TV**:
-    
-	  Install and setup VitaCheat (https://github.com/r0ah/vitacheat/wiki/Quick-Start)
-      Place the files into ux0:vitacheat/db/
-      Enable it on the overlay (or edit _V0 to _V1)
-  
-  **Vita3K**:
-    
-	  Place the files into Vita3K/cheats/
-      Enable it in Manage -> Cheats (or edit _V0 to _V1)
-	  
- ### Installation guide for the multiplayer patch:
-  **Vita, Vita TV and Vita3K**:
-  
-    Place the files into ux0:tai/
-  
-  **Vita**:
-  
-    Install and setup MiniVitaTV (https://github.com/TheOfficialFloW/MiniVitaTV) and pair your controllers.
-	
-  **Vita3K**:
-  
-    Enable PS TV mode.
-  
-  **Vita and Vita TV**:
-  
-    Edit the config.txt in ux0:tai/ with the following: (create it if it doesn't exist)
-    ux0:tai/toir_hr_ctrl.skrpx goes below *KERNEL
-	
-	*This is required because otherwise controller 2 won't work.
-  
-  **Vita, Vita TV and Vita3K**:
-  
-    Edit the config.txt in ux0:tai/ with the following: (create it if it doesn't exist)
-    ux0:tai/toir_hr_coop.suprx goes below your game region's code *PCSG00125 (JP), *PCSE00429 (US), *PCSB00550 (EU). (if it's not in the config, add it)
-	
-  **Vita, Vita TV**:
-    
-	Reboot the system.
-	
-Once in-game, player 2-4 can either change their control mode from the field arte menu, or in battle with select.
-  
- #### Troubleshooting:
-   If all controllers control slot 1, MiniVitaTV hasn't been setup properly or PS TV mode hasn't been enabled.
-   
-   If the button hint doesn't appear in the arte menu, the patch isn't loaded. Check if you put the patch in the correct place, and if you setup your config.txt properly.
 
 Thanks to Kevan for testing the multiplayer patch on a real PS Vita.
+
+# See also
+https://github.com/Sora3100/Tales_of_Cheat_Tables
+
+https://github.com/ucuckic/tales_patches
+
+https://github.com/guidocella/tales-patches
